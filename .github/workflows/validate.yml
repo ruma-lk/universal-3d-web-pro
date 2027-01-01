@@ -38,7 +38,8 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run build
   browser-smoke:
-    runs-on: ubuntu-latest
+    # Playwright 1.55.1 is not compatible with the Ubuntu 26.04 latest runner.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

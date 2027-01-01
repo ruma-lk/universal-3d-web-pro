@@ -1,6 +1,6 @@
 # Universal 3D Web Engineering Pro
 
-A portable agent skill pack for building, improving and auditing real-time 3D web experiences. One master skill routes to 25 domain references, 160 techniques, 16 experience presets, original sample shaders, four code starters, validation scripts and adaptive-quality helpers. This is **not** a rendering engine, MCP server, AI model or guarantee that every advanced technique works on every device.
+A portable agent skill pack for building, improving and auditing real-time 3D web experiences. One master skill routes to 37 domain references, 220 techniques, 17 experience presets, original sample shaders, four code starters, validation scripts and adaptive-quality helpers. This is **not** a rendering engine, MCP server, AI model or guarantee that every advanced technique works on every device.
 
 ## Install
 
@@ -25,6 +25,18 @@ Linux/macOS: `sh scripts/install.sh --agent opencode --scope user`. Windows Powe
 Manual installation: copy the complete `skills/universal-3d-web-pro` directory into the corresponding parent above. Restart or start a new agent session. Ask **“Use universal-3d-web-pro to create an interactive 3D product showcase. Preserve my existing stack, brand assets and functionality.”** Claude Code can also use `/universal-3d-web-pro`; OpenCode can mention `@universal-3d-web-pro`; Codex can select the skill from its available skills or mention its name.
 
 Compatibility references: [Claude Code skills](https://code.claude.com/docs/en/skills), [OpenCode skills](https://opencode.ai/docs/skills/), [OpenAI skill installation](https://developers.openai.com/api/reference/cli). These folder conventions have been checked against published documentation; live agent invocation has not been tested.
+
+## Visual Fidelity Edition (1.1.0)
+
+The default target for named real subjects is realistic, not a blockout. The master routes to 12 new reference, reconstruction and visual QA modules, requires asset-first selection and prohibits generic identity-critical replacement geometry. Four quality levels distinguish prototype, intentionally stylized, realistic, and photorealistic targets. No guarantee of photorealism is implied.
+
+Read the [fidelity contract](skills/universal-3d-web-pro/assets/fidelity/contract.md), the [Sigiriya negative regression](skills/universal-3d-web-pro/assets/fidelity/sigiriya-case.md), and copy the [report template](skills/universal-3d-web-pro/assets/fidelity/report-template.json) into each project. Capture actual render screenshots, match references, and record review observations. Run the structural gate:
+```sh
+python skills/universal-3d-web-pro/scripts/visual_gate.py /path/to/project/visual-report.json --root /path/to/project
+```
+Exit 0 means evidence contract passes, not that the script judges realism. Exit 1 is invalid evidence, exit 2 is blocked/failed. The provided negative regression should exit 2. Missing assets and runtime evidence block a final claim.
+
+Existing projects: install into the same agent path after backing up the prior directory, replacing that one complete installation intentionally (the installer still refuses to overwrite). Restart the agent. Existing engine adapters, presets and path conventions are unchanged.
 
 ## Use and customize
 

@@ -15,7 +15,7 @@ class PackTests(unittest.TestCase):
                 installer.install(dest)
                 self.assertTrue((dest/'SKILL.md').is_file())
                 self.assertEqual((dest/'SKILL.md').read_bytes(),(installer.SOURCE/'SKILL.md').read_bytes())
-                self.assertEqual(len(list((dest/'references').glob('*.md'))),25)
+                self.assertEqual(len(list((dest/'references').glob('*.md'))),37)
                 with self.assertRaises(FileExistsError):installer.install(dest)
     def test_glb_valid_and_truncated(self):
         with tempfile.TemporaryDirectory() as td:

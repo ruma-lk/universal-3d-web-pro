@@ -18,9 +18,16 @@
       "20-performance.md",
       "21-cross-platform.md",
       "23-accessibility.md",
-      "24-qa.md"
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md"
     ],
-    "strategy": "Studio light, PBR, demand rendering, HTML product facts"
+    "strategy": "Studio light, PBR, demand rendering, HTML product facts",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "forest-world",
@@ -39,9 +46,16 @@
       "20-performance.md",
       "21-cross-platform.md",
       "23-accessibility.md",
-      "24-qa.md"
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md"
     ],
-    "strategy": "Seeded scatter, instancing, fog, mobile density"
+    "strategy": "Seeded scatter, instancing, fog, mobile density",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "architecture",
@@ -61,9 +75,16 @@
       "20-performance.md",
       "21-cross-platform.md",
       "23-accessibility.md",
-      "24-qa.md"
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md"
     ],
-    "strategy": "Baked lighting, calibrated scale, accessible floor plan"
+    "strategy": "Baked lighting, calibrated scale, accessible floor plan",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "data-globe",
@@ -81,7 +102,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Accurate geospatial data, HTML table, labels"
+    "strategy": "Accurate geospatial data, HTML table, labels",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "scroll-story",
@@ -99,7 +121,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Natural scrolling, static reduced-motion chapters"
+    "strategy": "Natural scrolling, static reduced-motion chapters",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "configurator",
@@ -117,9 +140,16 @@
       "20-performance.md",
       "21-cross-platform.md",
       "23-accessibility.md",
-      "24-qa.md"
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md"
     ],
-    "strategy": "Stable configuration state, original brand assets"
+    "strategy": "Stable configuration state, original brand assets",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "showroom",
@@ -138,9 +168,16 @@
       "20-performance.md",
       "21-cross-platform.md",
       "23-accessibility.md",
-      "24-qa.md"
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md"
     ],
-    "strategy": "Lazy load assets per area, accessible catalog"
+    "strategy": "Lazy load assets per area, accessible catalog",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "education",
@@ -158,7 +195,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Correct labeled units, pause and step, text explanation"
+    "strategy": "Correct labeled units, pause and step, text explanation",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "exhibition",
@@ -178,7 +216,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Licensed art, readable captions, fallback gallery"
+    "strategy": "Licensed art, readable captions, fallback gallery",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "game-like",
@@ -198,7 +237,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Bounded physics, clear input, original content"
+    "strategy": "Bounded physics, clear input, original content",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "digital-twin",
@@ -218,7 +258,8 @@
       "24-qa.md",
       "25-deployment.md"
     ],
-    "strategy": "Data timestamps, stale-state indications, accurate geometry"
+    "strategy": "Data timestamps, stale-state indications, accurate geometry",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "character",
@@ -238,7 +279,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Retarget animations, facial morphs, consent for likenesses"
+    "strategy": "Retarget animations, facial morphs, consent for likenesses",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "map",
@@ -255,9 +297,16 @@
       "20-performance.md",
       "21-cross-platform.md",
       "23-accessibility.md",
-      "24-qa.md"
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md"
     ],
-    "strategy": "Geodata licensing, coordinate accuracy, map alternative"
+    "strategy": "Geodata licensing, coordinate accuracy, map alternative",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "event",
@@ -277,7 +326,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Display aspect ratio, brand safe margins, repeatable timeline"
+    "strategy": "Display aspect ratio, brand safe margins, repeatable timeline",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "ocean",
@@ -298,7 +348,8 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Layered waves, reflection update budget, static fallback"
+    "strategy": "Layered waves, reflection update budget, static fallback",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
   },
   {
     "id": "xr-tour",
@@ -317,6 +368,45 @@
       "23-accessibility.md",
       "24-qa.md"
     ],
-    "strategy": "Meter scale, session permission, comfort, non-XR fallback"
+    "strategy": "Meter scale, session permission, comfort, non-XR fallback",
+    "fidelity_policy": "Apply level selection and visual fidelity contract before modelling; read fidelity modules conditionally per target and subject."
+  },
+  {
+    "id": "heritage-landmark",
+    "title": "Reference-driven real landmark explorer",
+    "goal": "Realistic current-condition or explicitly labelled historical reconstruction",
+    "modules": [
+      "01-scene-architecture.md",
+      "02-environment.md",
+      "03-geometry.md",
+      "04-materials.md",
+      "05-textures.md",
+      "06-lighting.md",
+      "07-shadows.md",
+      "08-reflections.md",
+      "09-atmosphere.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md",
+      "26-reference-intelligence.md",
+      "27-geographic-reconstruction.md",
+      "28-photogrammetry.md",
+      "29-advanced-modelling.md",
+      "30-asset-discovery.md",
+      "31-natural-environments.md",
+      "32-architectural-reconstruction.md",
+      "33-real-world-scale.md",
+      "34-visual-validation.md",
+      "35-automated-refinement.md",
+      "36-blender-pipeline.md",
+      "37-historical-accuracy.md"
+    ],
+    "strategy": "Asset-first licensed or evidence-reconstructed hero; matched views and mapped context before rendering, visual acceptance required. Historical layers separate. Stop if identity-critical materials or geometry unavailable.",
+    "fidelity_policy": "Default level 3; level 4 only as an explicitly selected target supported by assets and device budget."
   }
 ]

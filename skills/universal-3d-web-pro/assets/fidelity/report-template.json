@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "subject": "Replace with actual subject",
+  "subject_kind": "real",
+  "target_level": 3,
+  "phase": "Replace with observed date/phase",
+  "status": "blocked",
+  "blockers": [
+    "Collect real references and assets, capture actual render, review against sources."
+  ],
+  "references": [],
+  "assets": [],
+  "captures": [],
+  "criteria": {},
+  "review": {
+    "reviewer": "",
+    "date": "",
+    "kind": "agent"
+  },
+  "technical": {
+    "result": "blocked",
+    "observations": "Not yet tested"
+  },
+  "context": "landmark",
+  "style_agreement": ""
+}

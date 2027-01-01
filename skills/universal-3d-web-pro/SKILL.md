@@ -1,20 +1,29 @@
 ---
 name: universal-3d-web-pro
-description: Design, implement, audit and optimize interactive 3D web experiences, cinematic product showcases, real-time environments, WebGL/WebGPU rendering, Three.js, React Three Fiber, Babylon.js, shaders, 3D assets, animation, XR and responsive GPU performance. Use when creating or improving browser-based 3D scenes or integrating them into existing web apps.
+description: Design, implement, audit and optimize interactive 3D web experiences, cinematic product showcases, real-time environments, WebGL/WebGPU rendering, Three.js, React Three Fiber, Babylon.js, shaders, asset-first visual fidelity, realistic landmark/product reconstruction, photographic references, 3D assets, animation, XR and responsive GPU performance. Use when creating or improving browser-based 3D scenes or integrating them into existing web apps.
 ---
 # Universal 3D Web Engineering Pro
 
 ## Mission
 Turn the user's creative brief into a visually coherent, accessible, measurable 3D experience. Enable only effects that serve the brief and target hardware. Do not migrate an existing framework or damage approved assets, branding, UI, site content or functionality. Never distort product geometry, labels or logos. No deployment or major dependency replacement without authorization.
 
+## Visual fidelity is a hard gate
+Read [visual fidelity contract](assets/fidelity/contract.md) before design. Default to **level 3 realistic** for named real-world landmarks, products and architecture unless explicitly asked for stylized or prototype. Level 1 = prototype; level 2 = intentional stylization; level 3 = realistic; level 4 = photorealistic target, not a guarantee. Never silently downgrade.
+- For level 3/4, read module 26 (references), 29 (modeling), 30 (asset discovery), 33 (scale), 34 (visual validation) and 35 (refinement); add 27 (geography), 28 (scan), 31 (natural setting), 32 (architecture), 36 (Blender), 37 (heritage) where applicable.
+- Collect traceable multi-view reference and measured scale/plan where relevant, audit existing assets and license, identify critical subject geometry, acquire or create accurate assets before building. Generic primitives/low-poly cylinders, spheres or noise-only shapes cannot be final identity-critical geometry for realistic subjects. Accurate reference-driven procedural generation is allowed.
+- When reference coverage or accurate, rights-cleared assets are missing, state the gap and offer a labelled blockout or acquisition/modelling route. Do not claim a completed realistic reconstruction. Keep the target even if the prototype is lower fidelity.
+- Before claiming visual completion, capture actual browser output (desktop/mobile and three canonical views for level 3/4). Compare with matched references on identity, geometry/scale, layout, materials, environment, lighting, provenance, technical behavior and fallback. Fix failures iteratively or report blocked. Build success, attractive effects and image generation are not evidence of a matching 3D reconstruction.
+- Copy [report template](assets/fidelity/report-template.json) into the project and run [visual evidence gate](scripts/visual_gate.py) with project-root evidence files. Exit 0 only verifies report and evidence structure; actual visual judgement and asset rights still require review. Do not mark ready if any applicable criterion or test is unverified. Log reviewer and actual limitations.
+- For a real landmark, use the [Sigiriya regression case](assets/fidelity/sigiriya-case.md) and [negative fixture](assets/fidelity/sigiriya-regression.json) as a guard against generic primitive substitution, not as an actual model.
+
 ## Workflow
 1. Inspect repository instructions, package manifests, existing renderer/version, routes, design, assets/licenses, build/tests and baseline performance. Distinguish requested new work from existing code; decide whether 3D is even needed (video, static imagery or HTML may be better).
-2. Set scope: purpose, visual references, main camera/interaction, asset availability, target browser/devices, reduced-motion fallback, performance budget, acceptance tests. Ask only about consequential ambiguities; otherwise state assumptions. Document a reversible change plan.
+2. Establish the fidelity level and asset/reference contract above before choosing geometry. Set scope: purpose, visual references, main camera/interaction, asset availability, target browser/devices, reduced-motion fallback, performance budget, acceptance tests. Ask only about consequential ambiguities; otherwise state assumptions. Document a reversible change plan.
 3. Select a preset from [presets.json](assets/presets/presets.json) and only relevant references below. Read scene architecture, performance, accessibility and QA on every implementation, deployment for release work. Use no more than the needed modules; do not load every file by default.
 4. Choose the existing engine and use the installed version's official docs/types; check imports and APIs before writing. Prefer WebGL2 when broad support and predictability matter; use WebGPU only after feature checks and verified fallback. Prefer a static HTML/poster alternative if no supported renderer can initialize. Laravel/Inertia/Vite: keep server routes and SSR safe; mount client-only 3D in a component with teardown.
-5. Art-direct before coding: one focal subject, physically plausible scale, purposeful palette, readable composition, lighting hierarchy, motion staging. Start with a minimal scene, then add geometry, materials, lights and interaction. Integrate one expensive effect at a time, measure cost, and roll back regressions.
+5. Art-direct before coding: one focal subject, physically plausible scale, purposeful palette, readable composition, lighting hierarchy, motion staging. Start with an explicitly nonfinal blockout if necessary, verify the identity-critical hero geometry and spatial layout, then add materials, lights and interaction. Integrate one expensive effect at a time, measure cost, and roll back regressions.
 6. Implement lifecycle ownership, abort stale loads, handle resize, DPR, visibility, context loss and async errors, dispose only resources you own. One render loop. Provide semantic HTML navigation, keyboard alternatives, touch support, visible focus, reduced-motion and fallback states.
-7. Validate: run existing build/tests, smoke-test routes and interactions, inspect console, shader compilation and GPU timing where available, capture representative desktop/mobile screenshots, compare against baseline, verify asset integrity and cleanup. Record actual test environment/results; distinguish estimated targets from measured results. If GPU/browser unavailable, mark runtime tests unverified.
+7. Validate: run existing build/tests, smoke-test routes and interactions, inspect console, shader compilation and GPU timing where available, capture representative desktop/mobile screenshots, compare against matched visual references and baseline, verify asset integrity and cleanup; execute the visual evidence gate for realistic delivery. Record actual test environment/results; distinguish estimated targets from measured results. If GPU/browser unavailable, mark runtime tests unverified.
 8. Deliver a concise change summary, files changed, techniques selected and rejected, budgets and measurements, known limitations plus rollback steps. Do not claim a feature works or tests passed unless verified.
 
 ## Routing index
@@ -45,6 +54,19 @@ Read the modules below when the output requires their domain. Each includes impl
 - [Accessibility](references/23-accessibility.md) — All builds.
 - [Testing and debugging](references/24-qa.md) — All builds.
 - [Production deployment](references/25-deployment.md) — Release, CDN and operations.
+
+- [Visual reference intelligence](references/26-reference-intelligence.md) — Real or realistic subject research.
+- [Geographic reconstruction](references/27-geographic-reconstruction.md) — Real-world site/terrain.
+- [Photogrammetry and scan reconstruction](references/28-photogrammetry.md) — Captured or scanned geometry.
+- [Advanced asset modelling](references/29-advanced-modelling.md) — Identity-critical mesh construction.
+- [Asset discovery and rights](references/30-asset-discovery.md) — Asset acquisition and rights.
+- [Natural environment fidelity](references/31-natural-environments.md) — Realistic natural setting.
+- [Architectural and archaeological reconstruction](references/32-architectural-reconstruction.md) — Buildings, heritage, archaeology.
+- [Real-world scale engineering](references/33-real-world-scale.md) — Measured scale and proportion.
+- [Screenshot-based visual validation](references/34-visual-validation.md) — Visual release gate.
+- [Iterative visual refinement](references/35-automated-refinement.md) — Screenshot-driven iteration.
+- [Blender asset production pipeline](references/36-blender-pipeline.md) — Offline modelling and asset export.
+- [Historical and cultural accuracy](references/37-historical-accuracy.md) — Heritage and historical phases.
 
 ## Reusable implementation assets
 - [Quality controller and frame metrics](assets/templates/shared/quality.mjs) — pure JS helpers; [capability probe](assets/templates/shared/capabilities.mjs) — browser-only.

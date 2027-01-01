@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "subject": "Sigiriya interactive landmark explorer \u2014 screenshot supplied by user",
+  "subject_kind": "real",
+  "target_level": 3,
+  "phase": "Present-day remains, pending confirmation of the intended historical phase",
+  "status": "blocked",
+  "blockers": [
+    "User screenshot shows a simplified faceted, nearly cylindrical central rock; identity-critical silhouette is not verified.",
+    "No authorized accurate hero mesh, multi-view scan, surveyed geometry, or source-linked dimensions were provided in this case.",
+    "The flat green terrain, repetitive spherical trees and simplified gardens are not checked against mapped and photographic references.",
+    "Actual implementation, browser captures from other viewpoints, material provenance, mobile/desktop measurements and historical review are unavailable."
+  ],
+  "references": [
+    {
+      "id": "unesco",
+      "source": "https://whc.unesco.org/en/list/202",
+      "view": "heritage context; source lead, not a matched camera image",
+      "rights": "reference-only"
+    },
+    {
+      "id": "ccf",
+      "source": "https://ccf.gov.lk/heritage-sites/sigiriya-rock-fortress/",
+      "view": "site context and garden descriptions; source lead",
+      "rights": "reference-only"
+    }
+  ],
+  "assets": [],
+  "captures": [],
+  "criteria": {
+    "identity": {
+      "result": "fail",
+      "observations": "The supplied screenshot looks like a generic rock tower, not a verified recognizable multi-view reconstruction.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "geometry_scale": {
+      "result": "blocked",
+      "observations": "No measured dimensions or camera match available.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "layout": {
+      "result": "blocked",
+      "observations": "Garden and paths require plan-based verification.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "materials": {
+      "result": "fail",
+      "observations": "Faceted, homogeneous tan rock surface lacks visible natural detail at the shown view.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "environment": {
+      "result": "fail",
+      "observations": "Sparse repeated spherical trees, flat terrain and solid cloud shapes undermine the realistic target.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "lighting_composition": {
+      "result": "blocked",
+      "observations": "Single screenshot shows pale fog and artificial lighting; no reference-matched views.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "provenance": {
+      "result": "blocked",
+      "observations": "No model/texture license and source inventory available.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "technical": {
+      "result": "blocked",
+      "observations": "No actual build or interaction tests for this scene.",
+      "reference_ids": [],
+      "capture_ids": []
+    },
+    "fallback": {
+      "result": "blocked",
+      "observations": "Only one viewport screenshot available.",
+      "reference_ids": [],
+      "capture_ids": []
+    }
+  },
+  "review": {
+    "reviewer": "Agent inspecting user-supplied screenshot only",
+    "date": "2027-01-01",
+    "kind": "agent"
+  },
+  "technical": {
+    "result": "blocked",
+    "observations": "No project source or runtime was supplied."
+  },
+  "context": "landmark",
+  "style_agreement": ""
+}
