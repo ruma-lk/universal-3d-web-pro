@@ -1,0 +1,322 @@
+[
+  {
+    "id": "product-showcase",
+    "title": "Product showcase",
+    "goal": "Cinematic hero, orbit, approved product asset",
+    "modules": [
+      "01-scene-architecture.md",
+      "04-materials.md",
+      "05-textures.md",
+      "06-lighting.md",
+      "07-shadows.md",
+      "08-reflections.md",
+      "12-post-processing.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Studio light, PBR, demand rendering, HTML product facts"
+  },
+  {
+    "id": "forest-world",
+    "title": "Forest environment",
+    "goal": "Layered terrain, trees and atmosphere",
+    "modules": [
+      "01-scene-architecture.md",
+      "02-environment.md",
+      "03-geometry.md",
+      "04-materials.md",
+      "06-lighting.md",
+      "07-shadows.md",
+      "09-atmosphere.md",
+      "10-particles.md",
+      "14-cinematic.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Seeded scatter, instancing, fog, mobile density"
+  },
+  {
+    "id": "architecture",
+    "title": "Architectural walkthrough",
+    "goal": "Room-scale building inspection",
+    "modules": [
+      "01-scene-architecture.md",
+      "03-geometry.md",
+      "04-materials.md",
+      "05-textures.md",
+      "06-lighting.md",
+      "07-shadows.md",
+      "08-reflections.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Baked lighting, calibrated scale, accessible floor plan"
+  },
+  {
+    "id": "data-globe",
+    "title": "Interactive data globe",
+    "goal": "Geographic 3D information",
+    "modules": [
+      "01-scene-architecture.md",
+      "03-geometry.md",
+      "11-shaders.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Accurate geospatial data, HTML table, labels"
+  },
+  {
+    "id": "scroll-story",
+    "title": "Scroll storytelling",
+    "goal": "Narrative chapters and camera beats",
+    "modules": [
+      "01-scene-architecture.md",
+      "06-lighting.md",
+      "12-post-processing.md",
+      "13-animation.md",
+      "14-cinematic.md",
+      "18-web-experience.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Natural scrolling, static reduced-motion chapters"
+  },
+  {
+    "id": "configurator",
+    "title": "Product configurator",
+    "goal": "Material and component customization",
+    "modules": [
+      "01-scene-architecture.md",
+      "04-materials.md",
+      "05-textures.md",
+      "06-lighting.md",
+      "08-reflections.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Stable configuration state, original brand assets"
+  },
+  {
+    "id": "showroom",
+    "title": "Virtual showroom",
+    "goal": "Collection browsing in 3D space",
+    "modules": [
+      "01-scene-architecture.md",
+      "02-environment.md",
+      "03-geometry.md",
+      "04-materials.md",
+      "06-lighting.md",
+      "07-shadows.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Lazy load assets per area, accessible catalog"
+  },
+  {
+    "id": "education",
+    "title": "Educational simulation",
+    "goal": "Explain a system with visual controls",
+    "modules": [
+      "01-scene-architecture.md",
+      "03-geometry.md",
+      "13-animation.md",
+      "15-physics.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Correct labeled units, pause and step, text explanation"
+  },
+  {
+    "id": "exhibition",
+    "title": "Virtual exhibition",
+    "goal": "Gallery navigation and artwork",
+    "modules": [
+      "01-scene-architecture.md",
+      "04-materials.md",
+      "05-textures.md",
+      "06-lighting.md",
+      "07-shadows.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Licensed art, readable captions, fallback gallery"
+  },
+  {
+    "id": "game-like",
+    "title": "Game-like microsite",
+    "goal": "Original interactive gameplay experience",
+    "modules": [
+      "01-scene-architecture.md",
+      "02-environment.md",
+      "03-geometry.md",
+      "10-particles.md",
+      "13-animation.md",
+      "15-physics.md",
+      "16-interaction.md",
+      "17-audio.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Bounded physics, clear input, original content"
+  },
+  {
+    "id": "digital-twin",
+    "title": "Digital twin",
+    "goal": "Data-driven equipment or facility",
+    "modules": [
+      "01-scene-architecture.md",
+      "03-geometry.md",
+      "04-materials.md",
+      "13-animation.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md",
+      "25-deployment.md"
+    ],
+    "strategy": "Data timestamps, stale-state indications, accurate geometry"
+  },
+  {
+    "id": "character",
+    "title": "Character experience",
+    "goal": "Original rigged interactive character",
+    "modules": [
+      "01-scene-architecture.md",
+      "04-materials.md",
+      "05-textures.md",
+      "06-lighting.md",
+      "13-animation.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Retarget animations, facial morphs, consent for likenesses"
+  },
+  {
+    "id": "map",
+    "title": "3D map",
+    "goal": "Location visualization or terrain navigation",
+    "modules": [
+      "01-scene-architecture.md",
+      "02-environment.md",
+      "03-geometry.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "18-web-experience.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Geodata licensing, coordinate accuracy, map alternative"
+  },
+  {
+    "id": "event",
+    "title": "Event visualization",
+    "goal": "Stage, LED or immersive motion concept",
+    "modules": [
+      "01-scene-architecture.md",
+      "04-materials.md",
+      "06-lighting.md",
+      "09-atmosphere.md",
+      "10-particles.md",
+      "12-post-processing.md",
+      "13-animation.md",
+      "14-cinematic.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Display aspect ratio, brand safe margins, repeatable timeline"
+  },
+  {
+    "id": "ocean",
+    "title": "Ocean and water experience",
+    "goal": "Reflective water and coastal atmosphere",
+    "modules": [
+      "01-scene-architecture.md",
+      "02-environment.md",
+      "04-materials.md",
+      "06-lighting.md",
+      "08-reflections.md",
+      "09-atmosphere.md",
+      "11-shaders.md",
+      "12-post-processing.md",
+      "14-cinematic.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Layered waves, reflection update budget, static fallback"
+  },
+  {
+    "id": "xr-tour",
+    "title": "XR tour",
+    "goal": "Immersive AR/VR walkthrough",
+    "modules": [
+      "01-scene-architecture.md",
+      "04-materials.md",
+      "06-lighting.md",
+      "14-cinematic.md",
+      "16-interaction.md",
+      "19-asset-pipeline.md",
+      "20-performance.md",
+      "21-cross-platform.md",
+      "22-xr.md",
+      "23-accessibility.md",
+      "24-qa.md"
+    ],
+    "strategy": "Meter scale, session permission, comfort, non-XR fallback"
+  }
+]

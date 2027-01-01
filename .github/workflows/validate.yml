@@ -1,0 +1,54 @@
+name: Validate 3D skill pack
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  structure-and-install:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/validate.py
+      - run: python -m unittest discover -s tests
+      - run: node --test tests/quality.test.mjs
+  template-build:
+    strategy:
+      matrix:
+        template: [threejs, r3f, babylon, native]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skills/universal-3d-web-pro/assets/templates/${{ matrix.template }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+  browser-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - name: Build reference projects
+        run: |
+          for template in threejs r3f babylon native; do
+            (cd "skills/universal-3d-web-pro/assets/templates/$template" && npm ci --no-audit --no-fund && npm run build)
+          done
+      - run: npm run test:browser
